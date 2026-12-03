@@ -22,6 +22,6 @@
 matplotlib~=3.10
 ydata-profiling~=4.17
 setuptools~=80.10
-plotly~=7.1
+plotly~=7.2
 seaborn~=0.13
 great-tables~=1.2
