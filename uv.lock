@@ -40,7 +40,7 @@ wheels = [
 
 [[package]]
 name = "copier"
-version = "9.19.1"
+version = "9.19.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama" },
@@ -57,9 +57,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "questionary" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fb/16/c299f48d12a97c1fc51294cbb7874ad1ba701e8383559c85c7c0edfe7a28/copier-9.19.1.tar.gz", hash = "sha256:3fe48c38a290c90dfa67cfc7811bc3f576c03f59d3a1e6a09a8d46c2f0403988", size = 679744, upload-time = "2026-10-13T15:04:17.725Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/f3/d8149a8ddd5b5c835bec85b228e9df615a2a3e019f39cce5c9482338fdff/copier-9.19.3.tar.gz", hash = "sha256:f13960f01b31e17b9d0205a930e6808dbdddea1b545a38033da3b8f8a7e68e3d", size = 676719, upload-time = "2026-12-27T15:25:03.395Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2c/d7/8b9d508dda3b1ca828fb7e5ad26ca1bcb18b0b440f56c73625891ceedc7b/copier-9.19.1-py3-none-any.whl", hash = "sha256:1779270f5082b168982a4ec356afbca24545b3cf1ebb587d1dff843bb5bc9858", size = 68906, upload-time = "2026-10-13T15:04:16.074Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/6a/4c1c648a076aa14c2c2cd214a18cdcba2e163a78fa157ce42aea150c19b2/copier-9.19.3-py3-none-any.whl", hash = "sha256:1d2135e282ff493f1ab6a65367adba7bede5afc66ed29481e81b30b5d5e534b9", size = 72948, upload-time = "2026-12-27T15:25:01.946Z" },
 ]
 
 [[package]]
